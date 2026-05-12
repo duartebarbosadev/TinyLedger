@@ -24,4 +24,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "TinyLedger"
 include(":app")
- 
+include(":features:feature-balance")
+include(":features:feature-transaction")
+include(":features:feature-history")
